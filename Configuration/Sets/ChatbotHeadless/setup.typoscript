@@ -1,0 +1,22 @@
+# Headless TypoScript for moinferdi/chatbot-headless.
+# Content elements produce JSON configuration (no markup, no API key).
+# Dependencies: friendsoftypo3/headless (v4.x), moinferdi/chatbot
+
+# ---- Content Element: chatbot_widget as JSON ----
+# The data processor (chatbot-config) populates processedData with
+# configuration-only fields. The headless extension v4 serializes
+# processedData into the content element JSON.
+
+tt_content.chatbot_widget {
+  templateName >
+  dataProcessing.10 = chatbot-config
+}
+
+# ---- Global placement: "chatbot" node in page JSON ----
+
+lib.chatbotPageNode = USER
+lib.chatbotPageNode {
+  userFunc = Moinferdi\Chatbot\UserFunc\ChatbotPageNodeFunc->render
+}
+
+page.900 < lib.chatbotPageNode

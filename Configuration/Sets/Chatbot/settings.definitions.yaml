@@ -1,0 +1,40 @@
+categories:
+  chatbot:
+    label: "Chatbot"
+
+settings:
+  chatbot.enabled:
+    type: bool
+    default: false
+    label: "LLL:EXT:chatbot/Resources/Private/Language/locallang_db.xlf:settings.enabled"
+    category: chatbot
+  chatbot.openWebUiBaseUrl:
+    type: string
+    default: "https://your-openwebui.example.com"
+    label: "LLL:EXT:chatbot/Resources/Private/Language/locallang_db.xlf:settings.baseUrl"
+    category: chatbot
+  chatbot.defaultModel:
+    type: string
+    default: "gpt-4o"
+    label: "LLL:EXT:chatbot/Resources/Private/Language/locallang_db.xlf:settings.defaultModel"
+    category: chatbot
+  chatbot.color.primary:
+    type: string
+    default: "#4F9EF7"
+    label: "LLL:EXT:chatbot/Resources/Private/Language/locallang_db.xlf:settings.colorPrimary"
+    category: chatbot
+  chatbot.color.background:
+    type: string
+    default: "#ffffff"
+    label: "LLL:EXT:chatbot/Resources/Private/Language/locallang_db.xlf:settings.colorBackground"
+    category: chatbot
+  chatbot.color.text:
+    type: string
+    default: "#1a1a1a"
+    label: "LLL:EXT:chatbot/Resources/Private/Language/locallang_db.xlf:settings.colorText"
+    category: chatbot
+  chatbot.position:
+    type: string
+    default: "bottom-right"
+    label: "LLL:EXT:chatbot/Resources/Private/Language/locallang_db.xlf:settings.position"
+    category: chatbot

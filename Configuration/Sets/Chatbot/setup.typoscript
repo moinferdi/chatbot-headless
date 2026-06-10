@@ -1,0 +1,9 @@
+# Base Chatbot set — configuration & data layer only (no rendering).
+# The headless set moinferdi/chatbot-headless depends on this and provides
+# the JSON output via headless TypoScript.
+
+# Register data processor for the chatbot_widget content element.
+tt_content.chatbot_widget =< lib.contentElement
+tt_content.chatbot_widget {
+  dataProcessing.10 = chatbot-config
+}

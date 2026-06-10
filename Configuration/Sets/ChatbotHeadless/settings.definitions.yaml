@@ -1,0 +1,23 @@
+categories:
+  chatbot:
+    label: "Chatbot"
+
+settings:
+  chatbot.allowedOrigins:
+    type: string
+    default: ""
+    label: "LLL:EXT:chatbot/Resources/Private/Language/locallang_db.xlf:settings.allowedOrigins"
+    description: "LLL:EXT:chatbot/Resources/Private/Language/locallang_db.xlf:settings.allowedOrigins.description"
+    category: chatbot
+  chatbot.requireServerSecret:
+    type: bool
+    default: false
+    label: "LLL:EXT:chatbot/Resources/Private/Language/locallang_db.xlf:settings.requireServerSecret"
+    description: "LLL:EXT:chatbot/Resources/Private/Language/locallang_db.xlf:settings.requireServerSecret.description"
+    category: chatbot
+  chatbot.serverSecret:
+    type: string
+    default: ""
+    label: "LLL:EXT:chatbot/Resources/Private/Language/locallang_db.xlf:settings.serverSecret"
+    description: "LLL:EXT:chatbot/Resources/Private/Language/locallang_db.xlf:settings.serverSecret.description"
+    category: chatbot

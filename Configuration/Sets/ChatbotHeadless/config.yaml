@@ -1,0 +1,5 @@
+name: moinferdi/chatbot-headless
+label: Chatbot Headless (JSON output for Nuxt / headless frontends)
+dependencies:
+  - friendsoftypo3/headless
+  - moinferdi/chatbot

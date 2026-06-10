@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="EXT:chatbot/Resources/Private/Language/locallang_db.xlf" product-name="chatbot">
+    <header/>
+    <body>
+      <trans-unit id="pages.tab.chatbot" resname="pages.tab.chatbot"><source>Chatbot</source></trans-unit>
+      <trans-unit id="pages.tx_chatbot_enabled" resname="pages.tx_chatbot_enabled"><source>Enable Chatbot on this site</source></trans-unit>
+      <trans-unit id="pages.tx_chatbot_everywhere" resname="pages.tx_chatbot_everywhere"><source>Show on every page</source></trans-unit>
+      <trans-unit id="pages.tx_chatbot_base_url" resname="pages.tx_chatbot_base_url"><source>OpenWebUI Base URL</source></trans-unit>
+      <trans-unit id="pages.tx_chatbot_model" resname="pages.tx_chatbot_model"><source>Model ID</source></trans-unit>
+      <trans-unit id="pages.tx_chatbot_api_key" resname="pages.tx_chatbot_api_key"><source>API Key</source></trans-unit>
+      <trans-unit id="pages.tx_chatbot_color_primary" resname="pages.tx_chatbot_color_primary"><source>Primary Color</source></trans-unit>
+      <trans-unit id="pages.tx_chatbot_color_background" resname="pages.tx_chatbot_color_background"><source>Background Color</source></trans-unit>
+      <trans-unit id="pages.tx_chatbot_color_text" resname="pages.tx_chatbot_color_text"><source>Text Color</source></trans-unit>
+      <trans-unit id="pages.tx_chatbot_position" resname="pages.tx_chatbot_position"><source>Widget Position</source></trans-unit>
+      <trans-unit id="pages.tx_chatbot_start_message" resname="pages.tx_chatbot_start_message"><source>Start Message</source></trans-unit>
+      <trans-unit id="pages.tx_chatbot_start_message.description" resname="pages.tx_chatbot_start_message.description"><source>Shown when the chat opens. This field is per-language: translate the root page to set a greeting for each language. Leave empty to use the built-in localized default. All other settings above are shared across languages.</source></trans-unit>
+      <trans-unit id="pages.tx_chatbot_position.bottom-right" resname="pages.tx_chatbot_position.bottom-right"><source>Bottom Right</source></trans-unit>
+      <trans-unit id="pages.tx_chatbot_position.bottom-left" resname="pages.tx_chatbot_position.bottom-left"><source>Bottom Left</source></trans-unit>
+      <trans-unit id="CType.chatbot_widget" resname="CType.chatbot_widget"><source>Chatbot Widget</source></trans-unit>
+      <trans-unit id="wizard.group" resname="wizard.group"><source>Chatbot</source></trans-unit>
+      <trans-unit id="wizard.widget" resname="wizard.widget"><source>Chatbot Widget</source></trans-unit>
+      <trans-unit id="wizard.widgetDescription" resname="wizard.widgetDescription"><source>Add an LLM-powered chatbot to this page</source></trans-unit>
+      <trans-unit id="settings.enabled" resname="settings.enabled"><source>Enable Chatbot</source></trans-unit>
+      <trans-unit id="settings.baseUrl" resname="settings.baseUrl"><source>OpenWebUI Base URL</source></trans-unit>
+      <trans-unit id="settings.defaultModel" resname="settings.defaultModel"><source>Default Model</source></trans-unit>
+      <trans-unit id="settings.colorPrimary" resname="settings.colorPrimary"><source>Primary Color</source></trans-unit>
+      <trans-unit id="settings.colorBackground" resname="settings.colorBackground"><source>Background Color</source></trans-unit>
+      <trans-unit id="settings.colorText" resname="settings.colorText"><source>Text Color</source></trans-unit>
+      <trans-unit id="settings.position" resname="settings.position"><source>Widget Position</source></trans-unit>
+      <trans-unit id="settings.allowedOrigins" resname="settings.allowedOrigins"><source>Allowed CORS Origins</source></trans-unit>
+      <trans-unit id="settings.allowedOrigins.description" resname="settings.allowedOrigins.description"><source>Comma-separated list of origins allowed to call the chat endpoint from the browser (e.g. https://nuxt.example.com,http://localhost:3000). The frontend base URL from the headless configuration is automatically included. Never use "*". For Topology B with server-to-server proxying, set requireServerSecret instead.</source></trans-unit>
+      <trans-unit id="settings.requireServerSecret" resname="settings.requireServerSecret"><source>Require Server Secret</source></trans-unit>
+      <trans-unit id="settings.requireServerSecret.description" resname="settings.requireServerSecret.description"><source>When enabled, the chat endpoint requires the X-Chatbot-Server-Secret header (Topology B: Nuxt server proxies requests). Browser-direct access (Topology A) is disabled.</source></trans-unit>
+      <trans-unit id="settings.serverSecret" resname="settings.serverSecret"><source>Server Secret</source></trans-unit>
+      <trans-unit id="settings.serverSecret.description" resname="settings.serverSecret.description"><source>Shared secret for the X-Chatbot-Server-Secret header. Used only when requireServerSecret is enabled.</source></trans-unit>
+    </body>
+  </file>
+</xliff>
